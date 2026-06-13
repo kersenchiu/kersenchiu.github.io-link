@@ -1,0 +1,33 @@
+{
+  "name": "qiukexin-personal-site",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.6.1",
+    "@react-three/postprocessing": "^3.0.4",
+    "@tailwindcss/vite": "^4.3.1",
+    "framer-motion": "^12.40.0",
+    "postprocessing": "^6.39.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-fast-marquee": "^1.6.5",
+    "react-router-dom": "^7.6.2",
+    "tailwindcss": "^4.3.1",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.2",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
