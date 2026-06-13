@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import path from 'path'
 
 export default defineConfig({
-  base: '/kersenchiu_kristen/',
+  base: '/kersenchiu.github.io-link/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
